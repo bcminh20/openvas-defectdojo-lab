@@ -1,0 +1,11 @@
+# Private SSL keys
+target/certs/*.key
+target/certs/*.crt
+
+# Clone của DefectDojo (chỉ lưu file override, hướng dẫn clone trong README)
+defectdojo/django-DefectDojo/
+
+# OS & Editor files
+.DS_Store
+*.swp
+__pycache__/
