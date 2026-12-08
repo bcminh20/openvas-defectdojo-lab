@@ -1,0 +1,9 @@
+services:
+  ospd-openvas:
+    networks:
+      - default
+      - vuln-lab-net
+
+networks:
+  vuln-lab-net:
+    external: true
